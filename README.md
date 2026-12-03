@@ -58,7 +58,7 @@ A multi-page personal portfolio website presenting my profile, education, techni
 
 - **MERN Stack Portfolio:** https://taksh-dev.vercel.app
 - **GitHub Profile:** https://github.com/Taksh1213
-- **Live Demo:** Add the deployed URL after publishing this portfolio.
+- **Live Demo:** https://taksh-developer-portfolio.netlify.app/
 
 ## Task 2 – Responsive Business Landing Page
 
