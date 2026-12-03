@@ -6,104 +6,145 @@ The assignments focus on practical frontend development using HTML, CSS, and Jav
 
 ## Repository Structure
 
-text
+```text
 week1-assignments/
- portfolio-website/
- business-landing-page/
- css-challenge/
- screenshots/
-EADME.md
-
+│
+├── portfolio-website/
+├── business-landing-page/
+├── css-challenge/
+├── screenshots/
+│   ├── portfolio-home-desktop.png
+│   ├── about-page.png
+│   ├── projects-page.png
+│   ├── contact-page.png
+│   └── portfolio-mobile.png
+│
+└── README.md
+```
 
 ## Task 1 – Professional Portfolio Website
 
-**Status:** Completed
+**Status: Completed**
 
-A multi-page personal portfolio website presenting my profile, education, technical skills, projects, and contact information.
+A responsive, multi-page personal portfolio website showcasing my profile, education, technical skills, development projects, and contact information.
 
 ### Pages
 
 - `index.html` – Home page
 - `about.html` – About me, education, and skills
 - `projects.html` – Development projects
-- `contact.html` – Contact information and form
+- `contact.html` – Contact information and contact form
 
-### Technologies
+### Technologies Used
 
 - HTML5
 - CSS3
 - JavaScript
-- CSS Flexbox and Grid
-- Responsive media queries
+- CSS Flexbox
+- CSS Grid
+- Responsive Media Queries
 - Browser Local Storage
 
 ### Features
 
+- Professional homepage and introduction
 - Responsive multi-page layout
-- Dark/light theme toggle with saved theme preference
-- Navigation between Home, About, Projects, and Contact
+- Dark and light theme toggle
+- Saved theme preference using Local Storage
+- Responsive navigation
 - Education section
-- Project showcase
+- Technical skills showcase
+- Development projects showcase
 - Contact form with client-side validation
+- Mobile-friendly design
 
-> Note: The contact form currently validates input in the browser. It does not send or store messages unless connected to a backend or form service.
+**Note:** The contact form currently performs frontend validation. It does not send or store messages.
 
-### Education Details Displayed
+### Education
 
-- **BCA:** SVET College, Jamnagar — Currently pursuing; expected graduation 2027
-- **HSC:** Noorie High School — 2022–2024; 62.3%
-- **SSC:** Kendriya Vidyalaya No. 2 Infantry Lines, Jamnagar — 2020–2022; 68.0%
+- **BCA:** SVET College, Jamnagar – Currently Pursuing (Expected Graduation: 2027)
+- **HSC:** Noorie High School – 2022–2024 (62.3%)
+- **SSC:** Kendriya Vidyalaya No. 2 Infantry Lines, Jamnagar – 2020–2022 (68.0%)
 
 ### Project Links
 
-- **MERN Stack Portfolio:** https://taksh-dev.vercel.app
+- **Live Portfolio:** https://taksh-developer-portfolio.netlify.app/
+- **GitHub Repository:** https://github.com/Taksh1213/week1-assignments
 - **GitHub Profile:** https://github.com/Taksh1213
-- **Live Demo:** https://taksh-developer-portfolio.netlify.app/
+- **MERN Stack Portfolio:** https://taksh-dev.vercel.app
 
 ## Task 2 – Responsive Business Landing Page
 
-**Status:** Not started / In progress
+**Status: Not Started**
 
-A responsive business landing page. Update this section with the final business concept, features, technology details, and live link after completing Task 2.
+A responsive business landing page focusing on professional branding, services, call-to-action buttons, and contact information.
+
+**Technologies:** HTML5, CSS3, JavaScript.
+
+**Project Folder:** `business-landing-page/`
 
 ## Task 3 – CSS Challenge
 
-**Status:** Not started / In progress
+**Status: Not Started**
 
-A set of CSS exercises or layouts demonstrating practical styling skills. Update this section with the completed challenges and screenshots after completing Task 3.
+A collection of CSS exercises demonstrating practical styling skills.
+
+Topics include:
+
+- CSS Flexbox
+- CSS Grid
+- Responsive card layouts
+- CSS animations and transitions
+- Hover effects
+
+**Technologies:** HTML5 and CSS3.
+
+**Project Folder:** `css-challenge/`
 
 ## Screenshots
 
-Store assignment screenshots in the `screenshots/` folder. Suggested portfolio screenshots:
+Screenshots of the completed portfolio website are stored in the `screenshots/` folder.
 
-- `portfolio-home-desktop.png`
-- `portfolio-home-mobile.png`
-- `portfolio-projects.png`
-- `portfolio-contact.png`
+### Portfolio Homepage
 
-Add screenshot previews here when available, for example:
+![Portfolio Homepage](screenshots/portfolio-home-desktop.png)
 
-```markdown
-![Portfolio homepage](screenshots/portfolio-home-desktop.png)
-```
+### About Page
 
-## Run the Portfolio Locally
+![About Page](screenshots/about-page.png)
+
+### Projects Page
+
+![Projects Page](screenshots/projects-page.png)
+
+### Contact Page
+
+![Contact Page](screenshots/contact-page.png)
+
+### Mobile Responsive View
+
+![Mobile Portfolio](screenshots/portfolio-mobile.png)
+
+## How to Run Locally
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/Taksh1213/week1-assignments.git
-   ```
+```bash
+git clone https://github.com/Taksh1213/week1-assignments.git
+```
 
-2. Open the `portfolio-website/` directory in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+2. Open the `portfolio-website/` folder in Visual Studio Code.
+
+3. Open `index.html` in your browser.
+
+4. Alternatively, use the VS Code Live Server extension.
 
 ## Deployment
 
-Deploy the `portfolio-website/` folder using Netlify or Vercel.
+The portfolio website is deployed using Netlify.
 
-- **Portfolio Live URL:** Add your deployment URL here.
-- **Repository URL:** https://github.com/Taksh1213/week1-assignments
+- **Live Website:** https://taksh-developer-portfolio.netlify.app/
+- **GitHub Repository:** https://github.com/Taksh1213/week1-assignments
 
 ## Author
 
@@ -112,12 +153,12 @@ Deploy the `portfolio-website/` folder using Netlify or Vercel.
 - GitHub: https://github.com/Taksh1213
 - MERN Stack Portfolio: https://taksh-dev.vercel.app
 
-## Internship
+## Internship Information
 
-- Organization: WeIntern Pvt. Ltd.
-- Program: Web Development Internship
-- Assignment: Week 1 – Web Development
+- **Organization:** WeIntern Pvt. Ltd.
+- **Program:** Web Development Internship
+- **Assignment:** Week 1 – Web Development
 
 ---
 
-This repository documents my practical learning and project work during the Week 1 Web Development Internship.
+This repository documents my practical learning, frontend development skills, and project work during the WeIntern Web Development Internship.
