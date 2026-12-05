@@ -28,6 +28,10 @@ week1-assignments/
 │       └── icons/
 │
 ├── css-challenge/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── README.md
 │
 ├── screenshots/
 │   ├── portfolio-home-desktop.png
@@ -38,7 +42,11 @@ week1-assignments/
 │   ├── landing-desktop.png
 │   ├── landing-hero-mobile.png
 │   ├── landing-services.png
-│   └── landing-contact-form.png
+│   ├── landing-contact-form.png
+│   ├── flex-desktop.png
+│   ├── flex-mobile.png
+│   ├── grid-layout.png
+│   └── animation-demo.png
 │
 └── README.md
 ```
@@ -112,7 +120,7 @@ A modern, responsive digital agency landing page focused on AI-powered solutions
 - Responsive Media Queries
 - DOM Manipulation
 
-### Planned Features
+### Features
 
 - Modern hero section
 - Professional navigation bar
@@ -132,23 +140,52 @@ A modern, responsive digital agency landing page focused on AI-powered solutions
 
 ## Task 3 – CSS Challenge
 
-**Status: Not Started**
+**Status: CSS Code Completed – Final Screenshots Pending**
 
-A collection of CSS exercises demonstrating practical styling and layout skills.
+A practical CSS challenge demonstrating modern layout techniques, responsive design, and animation effects.
 
-### Planned Topics
+### Exercise 1 – Flexbox Layout
 
-- CSS Flexbox
-- CSS Grid
-- Responsive card layouts
-- CSS animations and transitions
-- Hover effects
-- Responsive layouts
+Created a responsive testimonial card layout using CSS Flexbox.
+
+**Features:**
+- Three cards displayed horizontally on desktop.
+- Cards stack vertically on small screens.
+- Used `display: flex`, `justify-content`, `align-items`, and `gap`.
+- Added card hover effects and transitions.
+
+### Exercise 2 – CSS Grid Layout
+
+Created a responsive dashboard-style layout using CSS Grid.
+
+**Features:**
+- Six grid items.
+- Three-column desktop layout.
+- Two-column tablet layout.
+- Single-column small mobile layout.
+- Used `display: grid`, `grid-template-columns`, `repeat()`, and `gap`.
+
+### Exercise 3 – CSS Animation
+
+Created an animation component using CSS transitions and keyframes.
+
+**Features:**
+- Rotating loading spinner.
+- Animated button hover effect.
+- CSS transformations.
+- Smooth transitions.
+- Continuous animation using `@keyframes`.
 
 ### Technologies Used
 
 - HTML5
 - CSS3
+- CSS Flexbox
+- CSS Grid
+- CSS Transitions
+- CSS Transform
+- CSS Animations
+- Responsive Media Queries
 
 ### Project Folder
 
@@ -158,7 +195,7 @@ A collection of CSS exercises demonstrating practical styling and layout skills.
 
 ## Screenshots
 
-Screenshots of the completed assignments will be stored in the `screenshots/` folder.
+Screenshots of all three assignments are stored in the `screenshots/` folder.
 
 ### Task 1 – Portfolio Website
 
@@ -200,6 +237,24 @@ Screenshots of the completed assignments will be stored in the `screenshots/` fo
 
 ![NexaAI Contact](screenshots/landing-contact-form.png)
 
+### Task 3 – CSS Challenge
+
+**Flexbox Desktop Layout**
+
+![Flexbox Desktop](screenshots/flex-desktop.png)
+
+**Flexbox Mobile Layout**
+
+![Flexbox Mobile](screenshots/flex-mobile.png)
+
+**CSS Grid Layout**
+
+![CSS Grid](screenshots/grid-layout.png)
+
+**CSS Animation**
+
+![CSS Animation](screenshots/animation-demo.png)
+
 ---
 
 ## How to Run Locally
@@ -214,7 +269,7 @@ git clone https://github.com/Taksh1213/week1-assignments.git
 
 3. Open the required project folder.
 
-4. Open `index.html` in your browser.
+4. Open its `index.html` file in your browser.
 
 5. Alternatively, use the VS Code Live Server extension.
 
@@ -229,6 +284,10 @@ git clone https://github.com/Taksh1213/week1-assignments.git
 ### Task 2 – NexaAI Landing Page
 
 - **Live Website:** To be added after deployment.
+
+### Task 3 – CSS Challenge
+
+- **Live Website:** To be added if deployed.
 
 ### GitHub Repository
 
