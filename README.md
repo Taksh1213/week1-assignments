@@ -2,7 +2,7 @@
 
 This repository contains my Week 1 Web Development Internship assignments at **WeIntern Pvt. Ltd.**
 
-The assignments focus on practical frontend development using HTML, CSS, and JavaScript, including responsive layouts, page structure, styling, interactivity, and Git/GitHub workflow.
+The assignments focus on practical frontend development using HTML, CSS, and JavaScript, including responsive layouts, website design, styling, interactivity, and Git/GitHub workflow.
 
 ## Repository Structure
 
@@ -10,14 +10,35 @@ The assignments focus on practical frontend development using HTML, CSS, and Jav
 week1-assignments/
 │
 ├── portfolio-website/
+│   ├── index.html
+│   ├── about.html
+│   ├── projects.html
+│   ├── contact.html
+│   ├── css/
+│   └── js/
+│
 ├── business-landing-page/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   └── assets/
+│       ├── images/
+│       └── icons/
+│
 ├── css-challenge/
+│
 ├── screenshots/
 │   ├── portfolio-home-desktop.png
 │   ├── about-page.png
 │   ├── projects-page.png
 │   ├── contact-page.png
-│   └── portfolio-mobile.png
+│   ├── portfolio-mobile.png
+│   ├── landing-desktop.png
+│   ├── landing-hero-mobile.png
+│   ├── landing-services.png
+│   └── landing-contact-form.png
 │
 └── README.md
 ```
@@ -40,8 +61,7 @@ A responsive, multi-page personal portfolio website showcasing my profile, educa
 - HTML5
 - CSS3
 - JavaScript
-- CSS Flexbox
-- CSS Grid
+- CSS Flexbox and Grid
 - Responsive Media Queries
 - Browser Local Storage
 
@@ -58,7 +78,7 @@ A responsive, multi-page personal portfolio website showcasing my profile, educa
 - Contact form with client-side validation
 - Mobile-friendly design
 
-**Note:** The contact form currently performs frontend validation. It does not send or store messages.
+**Note:** The contact form performs frontend validation. It does not send or store messages.
 
 ### Education
 
@@ -73,57 +93,114 @@ A responsive, multi-page personal portfolio website showcasing my profile, educa
 - **GitHub Profile:** https://github.com/Taksh1213
 - **MERN Stack Portfolio:** https://taksh-dev.vercel.app
 
+---
+
 ## Task 2 – Responsive Business Landing Page
 
-**Status: Not Started**
+**Status: In Progress**
 
-A responsive business landing page focusing on professional branding, services, call-to-action buttons, and contact information.
+### Project Name: NexaAI – AI-Powered Digital Agency
 
-**Technologies:** HTML5, CSS3, JavaScript.
+A modern, responsive digital agency landing page focused on AI-powered solutions, digital services, professional branding, and customer engagement.
 
-**Project Folder:** `business-landing-page/`
+### Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- CSS Flexbox and Grid
+- Responsive Media Queries
+- DOM Manipulation
+
+### Planned Features
+
+- Modern hero section
+- Professional navigation bar
+- Digital agency introduction
+- Services showcase
+- AI-powered solutions section
+- Call-to-action buttons
+- Contact form with validation
+- Responsive mobile navigation
+- Mobile-friendly layout
+
+### Project Folder
+
+`business-landing-page/`
+
+---
 
 ## Task 3 – CSS Challenge
 
 **Status: Not Started**
 
-A collection of CSS exercises demonstrating practical styling skills.
+A collection of CSS exercises demonstrating practical styling and layout skills.
 
-Topics include:
+### Planned Topics
 
 - CSS Flexbox
 - CSS Grid
 - Responsive card layouts
 - CSS animations and transitions
 - Hover effects
+- Responsive layouts
 
-**Technologies:** HTML5 and CSS3.
+### Technologies Used
 
-**Project Folder:** `css-challenge/`
+- HTML5
+- CSS3
+
+### Project Folder
+
+`css-challenge/`
+
+---
 
 ## Screenshots
 
-Screenshots of the completed portfolio website are stored in the `screenshots/` folder.
+Screenshots of the completed assignments will be stored in the `screenshots/` folder.
 
-### Portfolio Homepage
+### Task 1 – Portfolio Website
+
+**Homepage**
 
 ![Portfolio Homepage](screenshots/portfolio-home-desktop.png)
 
-### About Page
+**About Page**
 
 ![About Page](screenshots/about-page.png)
 
-### Projects Page
+**Projects Page**
 
 ![Projects Page](screenshots/projects-page.png)
 
-### Contact Page
+**Contact Page**
 
 ![Contact Page](screenshots/contact-page.png)
 
-### Mobile Responsive View
+**Mobile Responsive View**
 
 ![Mobile Portfolio](screenshots/portfolio-mobile.png)
+
+### Task 2 – NexaAI Landing Page
+
+**Desktop Landing Page**
+
+![NexaAI Desktop](screenshots/landing-desktop.png)
+
+**Mobile Hero Section**
+
+![NexaAI Mobile](screenshots/landing-hero-mobile.png)
+
+**Services Section**
+
+![NexaAI Services](screenshots/landing-services.png)
+
+**Contact Form**
+
+![NexaAI Contact](screenshots/landing-contact-form.png)
+
+---
 
 ## How to Run Locally
 
@@ -133,18 +210,31 @@ Screenshots of the completed portfolio website are stored in the `screenshots/` 
 git clone https://github.com/Taksh1213/week1-assignments.git
 ```
 
-2. Open the `portfolio-website/` folder in Visual Studio Code.
+2. Open the `week1-assignments` folder in Visual Studio Code.
 
-3. Open `index.html` in your browser.
+3. Open the required project folder.
 
-4. Alternatively, use the VS Code Live Server extension.
+4. Open `index.html` in your browser.
+
+5. Alternatively, use the VS Code Live Server extension.
+
+---
 
 ## Deployment
 
-The portfolio website is deployed using Netlify.
+### Task 1 – Portfolio Website
 
 - **Live Website:** https://taksh-developer-portfolio.netlify.app/
-- **GitHub Repository:** https://github.com/Taksh1213/week1-assignments
+
+### Task 2 – NexaAI Landing Page
+
+- **Live Website:** To be added after deployment.
+
+### GitHub Repository
+
+https://github.com/Taksh1213/week1-assignments
+
+---
 
 ## Author
 
@@ -153,12 +243,17 @@ The portfolio website is deployed using Netlify.
 - GitHub: https://github.com/Taksh1213
 - MERN Stack Portfolio: https://taksh-dev.vercel.app
 
+---
+
 ## Internship Information
 
 - **Organization:** WeIntern Pvt. Ltd.
-- **Program:** Web Development Internship
+- **Program:** Full Stack Web Developer Internship
 - **Assignment:** Week 1 – Web Development
+- **Internship Start Date:** 1 December 2026
 
 ---
 
-This repository documents my practical learning, frontend development skills, and project work during the WeIntern Web Development Internship.
+This repository documents my practical learning, frontend development skills, and project work during the WeIntern internship.
+
+**Learn. Build. Experience. Grow.**
